@@ -1055,17 +1055,17 @@ jobs:
           force_y CONFIG_MACVLAN
 
           # IPv6 NAT：--net=nat 的 IPv6 出口（NAT66）
-          force_y CONFIG_IPV6
-          force_y CONFIG_IP6_NF_IPTABLES
-          force_y CONFIG_IP6_NF_NAT
-          force_y CONFIG_IP6_NF_TARGET_MASQUERADE
+          #force_y CONFIG_IPV6
+          #force_y CONFIG_IP6_NF_IPTABLES
+          #force_y CONFIG_IP6_NF_NAT
+          #force_y CONFIG_IP6_NF_TARGET_MASQUERADE
 
           # CPU / 进程限额：--cpus、--pids-limit
           # 注意：这两项会改 sched/cgroup 结构，破坏 GKI kABI。
           # 只刷 boot.img 时会导致原厂 vendor 模块 CRC 不匹配、掉模块甚至卡开机。
           # 确认能承担后果再取消注释。
-          force_y CONFIG_CGROUP_SCHED
-          force_y CONFIG_FAIR_GROUP_SCHED
+          #force_y CONFIG_CGROUP_SCHED
+          #force_y CONFIG_FAIR_GROUP_SCHED
           force_y CONFIG_CFS_BANDWIDTH
           force_y CONFIG_CGROUP_PIDS
 
